@@ -32,6 +32,7 @@ export default function PensionDrawdownExplained({ navigateTo, goTo }) {
     { title: 'Personal pensions: how you can take your pension', org: 'GOV.UK', url: 'https://www.gov.uk/personal-pensions-your-rights/how-you-can-take-pension' },
     { title: 'Lump sum allowance', org: 'GOV.UK', url: figureOn('pension.lump_sum_allowance', new Date()).sourceUrl },
     { title: 'Pension schemes rates and allowances', org: 'GOV.UK', url: figureOn('pension.annual_allowance', new Date()).sourceUrl },
+    { title: 'Capped drawdown', org: 'MoneyHelper', url: 'https://www.moneyhelper.org.uk/en/pensions-and-retirement/taking-your-pension/capped-drawdown' },
     { title: 'Pension Wise: free pension guidance', org: 'MoneyHelper', url: 'https://www.pensionwise.gov.uk' },
   ]
 
@@ -91,6 +92,15 @@ export default function PensionDrawdownExplained({ navigateTo, goTo }) {
         <li><strong>Tax surprises.</strong> Taking a large lump sum in a single year can cost more tax than the same money spread over several years.</li>
         <li><strong>Charges.</strong> Platform and fund charges reduce what is left every year.</li>
       </UL>
+
+      <H2>What about capped drawdown?</H2>
+      <P>
+        Capped drawdown is an older form of drawdown that limited how much income you could take each year. It was only available
+        before 6 April 2015, so new drawdown arrangements are flexi-access. If you already have a capped drawdown plan, it carries
+        on under its existing rules. If you take more than the cap allows, it converts to flexi-access drawdown, and the amount you
+        can pay into pensions with tax relief is reduced. The calculators here model a plain withdrawal amount, so they do not apply
+        the capped drawdown limit. Check your provider's statement for the maximum income on your plan.
+      </P>
 
       <H2>The alternatives</H2>
       <P>

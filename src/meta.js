@@ -460,7 +460,7 @@ export const PAGE_META = {
   guide_pension_drawdown_explained: {
     title: 'Pension Drawdown Explained (UK) | Paddock',
     description:
-      'How flexi-access pension drawdown works in the UK: the tax-free 25%, tax on the rest, the money purchase annual allowance, the main risks and the alternatives.',
+      'How flexi-access pension drawdown works in the UK: the tax-free 25%, tax on the rest, the money purchase annual allowance, what happened to capped drawdown, the main risks and the alternatives.',
     canonical: 'https://getpaddock.com/guides/pension-drawdown-explained',
     ogType: 'article',
     jsonLd: {
@@ -500,9 +500,9 @@ export const PAGE_META = {
   },
 
   tools_isa_growth: {
-    title: 'ISA Growth Calculator UK — Project Your ISA Value | Paddock',
+    title: 'Stocks and Shares ISA Calculator UK: Project Your ISA Growth | Paddock',
     description:
-      'Free ISA growth calculator. Enter your balance, monthly contributions and return to project your ISA over time, with a 3% / 5% / 7% comparison.',
+      'Free stocks and shares ISA calculator. Enter your balance, monthly contributions and expected return to project your ISA over time, with a 3% / 5% / 7% comparison.',
     canonical: 'https://getpaddock.com/tools/isa-growth-calculator',
     ogType: 'website',
     jsonLd: {
@@ -606,9 +606,9 @@ export const PAGE_META = {
   },
 
   tools_pension_drawdown: {
-    title: 'Pension Drawdown Calculator UK | How Long Will It Last? | Paddock',
+    title: 'Pension Drawdown Calculator UK: How Long Will My Pension Last? | Paddock',
     description:
-      'Free UK pension drawdown calculator. Estimate how long your pension or SIPP could last with drawdown and withdrawal assumptions.',
+      'Free UK pension drawdown calculator. See how long your pension or SIPP pot could last at the income you choose to withdraw. Runs in your browser; nothing is sent anywhere.',
     canonical: 'https://getpaddock.com/tools/pension-drawdown-calculator',
     ogType: 'website',
     jsonLd: {
